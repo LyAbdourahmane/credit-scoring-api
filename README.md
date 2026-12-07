@@ -1,4 +1,4 @@
-# **API de Scoring Crédit (MLOps – Déploiement & Monitoring)**
+# **API de Scoring Crédit (MLOps : Déploiement & Monitoring)**
 
 ## **Contexte du projet**
 
